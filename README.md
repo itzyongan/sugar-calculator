@@ -1,3 +1,7 @@
+> **Project moved**
+>
+> This project has moved to [itzyongan.github.io/sugar-calculator](https://github.com/itzyongan/itzyongan.github.io/tree/main/sugar-calculator). This repository is archived and no longer maintained.
+
 # 🥤 Sugar Calculator
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
